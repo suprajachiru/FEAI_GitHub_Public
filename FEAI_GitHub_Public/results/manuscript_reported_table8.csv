@@ -1,0 +1,6 @@
+Method,Accuracy (%),Precision (%),Recall (%),F1-Score (%),Decision Performance (%)
+Centralized Intelligence Model,84.2,83.8,84.0,83.9,84.6
+Federated Learning Model,86.5,86.1,86.3,86.2,86.9
+Federated Explainable Model,87.7,87.4,87.6,87.5,88.1
+Federated Agentic Model,89.0,88.8,89.1,88.9,89.4
+Proposed FEAI Framework,92.0,91.8,92.2,92.0,92.3
