@@ -1,6 +1,0 @@
-Configuration,Components,Performance (%),Seed
-FL Base,FL,86.9,42
-FL + Agentic,FL + Agentic,89.4,42
-FL + Agentic + Optimization,FL + Agentic + Optimization,90.8,42
-FL + Agentic + Optimization + XAI,FL + Agentic + Optimization + XAI,91.6,42
-Proposed FEAI,All components,92.3,42

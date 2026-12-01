@@ -1,6 +1,0 @@
-Dataset,Domain,Best Baseline Performance (%),Proposed FEAI Performance (%),Improvement (%),Sustainability Score
-METR-LA,Transportation,87.2,92.8,6.42,0.91
-Smart Grid Stability,Energy,89.1,94.3,5.84,0.94
-Air Quality,Environment,85.6,91.5,6.89,0.93
-Chicago Crime,Public Safety,84.8,90.6,6.84,0.9
-Average,Overall,86.7,92.3,6.5,0.92

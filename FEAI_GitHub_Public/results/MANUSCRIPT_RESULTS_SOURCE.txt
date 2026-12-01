@@ -1,3 +1,0 @@
-Source: Tables 8, 9, 13, and 14 of the accompanying user-provided manuscript.
-
-These CSV values are transcriptions of manuscript-reported results. They are not outputs reproduced by executing the repository code. The executable code currently covers the UCI Smart Grid Stability domain only and does not independently reproduce all four-domain results.
